@@ -51,32 +51,6 @@ const CORE_VALUES = [
   },
 ];
 
-const HERO_OFFERINGS = [
-  {
-    title: 'Digital, Cloud & AI',
-    subtitle: 'Product engineering, cloud, data & generative AI',
-    targetId: 'what-we-do',
-    icon: Cpu,
-  },
-  {
-    title: 'GCC-as-a-Service',
-    subtitle: 'Build-Operate-Transfer from Hyderabad',
-    targetId: 'gcc-solutions',
-    icon: Building2,
-  },
-  {
-    title: 'E-Invoicing & ERP',
-    subtitle: 'Avalara Certified Implementation Partner',
-    targetId: 'capabilities',
-    icon: FileCheck2,
-  },
-  {
-    title: 'Cybersecurity & Managed Ops',
-    subtitle: 'Delivered with Endurance Security',
-    targetId: 'capabilities',
-    icon: ShieldCheck,
-  },
-];
 
 function scrollToId(id: string) {
   const el = document.getElementById(id);
