@@ -736,10 +736,6 @@ export const TECHNOLOGY_PARTNERS = [
     name: 'Tableau | QlikView',
     description: 'Business intelligence, dashboards, visualization and data-driven insights.',
   },
-  {
-    name: 'Cherwell',
-    description: 'Flexible IT service management and service desk capabilities.',
-  },
 ];
 
 export const DIFFERENTIATORS = [
