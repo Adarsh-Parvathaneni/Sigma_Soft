@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useTranslation } from 'react-i18next';
 import {
   ArrowRight,
   ArrowUpRight,
@@ -84,7 +85,35 @@ function scrollToId(id: string) {
 
 /* 01. HERO — Deep Navy (#071B2A) with Signature Turquoise (#00C8C8) */
 export function HeroSection() {
+  const { t } = useTranslation();
   const heroMetrics = COMPANY_METRICS.slice(0, 3);
+
+  const heroOfferings = [
+    {
+      title: t('hero.offerings.digital.title'),
+      subtitle: t('hero.offerings.digital.subtitle'),
+      targetId: 'what-we-do',
+      icon: Cpu,
+    },
+    {
+      title: t('hero.offerings.gcc.title'),
+      subtitle: t('hero.offerings.gcc.subtitle'),
+      targetId: 'gcc-solutions',
+      icon: Building2,
+    },
+    {
+      title: t('hero.offerings.erp.title'),
+      subtitle: t('hero.offerings.erp.subtitle'),
+      targetId: 'capabilities',
+      icon: FileCheck2,
+    },
+    {
+      title: t('hero.offerings.security.title'),
+      subtitle: t('hero.offerings.security.subtitle'),
+      targetId: 'capabilities',
+      icon: ShieldCheck,
+    },
+  ];
 
   return (
     <section
@@ -111,21 +140,28 @@ export function HeroSection() {
 
       <div className="container-corporate relative z-10">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+          {/* LEFT CONTENT */}
           <div className="lg:col-span-7">
             <div className="inline-flex items-center gap-2.5 mb-6 px-3 py-1.5 rounded-full bg-[#102C40] border border-[#1C3B4E]">
               <span className="w-2 h-2 rounded-full bg-[#00C8C8]" />
               <span className="text-[11.5px] font-semibold uppercase tracking-[0.14em] text-[#00C8C8]">
-                Enterprise Technology Consulting &amp; Engineering
+                {t('hero.eyebrow')}
               </span>
             </div>
 
             <h1 className="text-4xl sm:text-5xl lg:text-[54px] font-bold leading-[1.1] tracking-tight text-[#F7FAFC]">
-              <span className="text-[#00C8C8]">Technology</span>, Engineering and{' '}
-              <span className="text-[#00C8C8]">Offshore Delivery</span>
+              <span className="text-[#00C8C8]">
+                {t('hero.headingFirst')}
+              </span>
+              {t('hero.headingMiddle')}
+              <span className="text-[#00C8C8]">
+                {t('hero.headingLast')}
+              </span>
             </h1>
 
             <p className="mt-6 text-lg sm:text-xl text-[#F7FAFC]/80 leading-relaxed max-w-2xl font-normal">
-              Your Agile &amp; Trusted Partner in Digital, Data, AI, and Global Transformation
+              {t('hero.subtitle')}
             </p>
 
             <div className="mt-10 flex flex-wrap items-center gap-4">
@@ -134,50 +170,61 @@ export function HeroSection() {
                 onClick={() => scrollToId('contact')}
                 className="inline-flex items-center gap-2 px-6 py-3.5 text-[14px] font-semibold rounded-lg bg-[#00C8C8] text-[#071B2A] hover:bg-[#00AFAF] transition-all duration-200 hover:-translate-y-0.5 cursor-pointer"
               >
-                <span>Contact Us</span>
+                <span>{t('hero.contactButton')}</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
+
               <button
                 type="button"
                 onClick={() => scrollToId('capabilities')}
                 className="inline-flex items-center gap-2 px-6 py-3.5 text-[14px] font-semibold rounded-lg bg-[#0B2233] border border-[#1C3B4E] text-[#F7FAFC] hover:border-[#00C8C8] transition-all duration-200 cursor-pointer"
               >
-                <span>Explore Our Capabilities</span>
+                <span>{t('hero.exploreButton')}</span>
               </button>
             </div>
           </div>
 
-          {/* Right Structured Offerings Panel */}
+          {/* RIGHT OFFERINGS PANEL */}
           <div className="lg:col-span-5">
             <div className="rounded-2xl border border-[#1C3B4E] bg-[#0B2233] p-6 sm:p-7 space-y-4">
+
               <div className="flex items-center justify-between pb-3 border-b border-[#1C3B4E]">
                 <span className="text-[11.5px] font-semibold uppercase tracking-[0.14em] text-[#00C8C8]">
-                  Core Practice &amp; Delivery Pillars
+                  {t('hero.pillarsTitle')}
                 </span>
-                <span className="text-[11.5px] text-[#7E909E]">US &amp; Hyderabad</span>
+
+                <span className="text-[11.5px] text-[#7E909E]">
+                  {t('hero.location')}
+                </span>
               </div>
 
               <div className="space-y-2.5">
-                {HERO_OFFERINGS.map((item) => {
+                {heroOfferings.map((item) => {
                   const Icon = item.icon;
+
                   return (
                     <button
-                      key={item.title}
+                      key={item.targetId + item.title}
                       type="button"
                       onClick={() => scrollToId(item.targetId)}
-                      className="w-full text-left p-3.5 rounded-xl bg-[#102C40] border border-[#1C3B4E] hover:border-[#00C8C8] transition-all duration-200 flex items-center justify-between gap-3 group cursor-pointer"
+                      className="w-full text-start p-3.5 rounded-xl bg-[#102C40] border border-[#1C3B4E] hover:border-[#00C8C8] transition-all duration-200 flex items-center justify-between gap-3 group cursor-pointer"
                     >
                       <div className="flex items-center gap-3.5">
                         <div className="w-9 h-9 rounded-lg bg-[#00C8C8]/12 text-[#00C8C8] flex items-center justify-center shrink-0 group-hover:bg-[#00C8C8]/20 transition-colors">
                           <Icon className="w-4 h-4" />
                         </div>
+
                         <div>
                           <div className="text-[14px] font-semibold text-[#F7FAFC]">
                             {item.title}
                           </div>
-                          <div className="text-[12px] text-[#7E909E] mt-0.5">{item.subtitle}</div>
+
+                          <div className="text-[12px] text-[#7E909E] mt-0.5">
+                            {item.subtitle}
+                          </div>
                         </div>
                       </div>
+
                       <ArrowRight className="w-4 h-4 text-[#7E909E] group-hover:text-[#00C8C8] transition-colors shrink-0" />
                     </button>
                   );
@@ -187,18 +234,21 @@ export function HeroSection() {
           </div>
         </div>
 
+        {/* METRICS */}
         <div className="mt-16 pt-10 border-t border-[#1C3B4E] grid grid-cols-1 sm:grid-cols-3 gap-8">
           {heroMetrics.map((metric) => (
             <div key={metric.value} className="flex items-baseline gap-4">
               <span className="font-[Manrope] text-4xl sm:text-[42px] font-bold text-[#00C8C8] tracking-tight">
                 {metric.value}
               </span>
+
               <span className="text-[14px] text-[#F7FAFC]/75 leading-snug">
                 {metric.description}
               </span>
             </div>
           ))}
         </div>
+
       </div>
     </section>
   );

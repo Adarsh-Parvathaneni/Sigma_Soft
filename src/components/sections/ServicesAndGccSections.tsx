@@ -317,9 +317,11 @@ export function CapabilitiesSection() {
               Our Capabilities
             </span>
           </div>
+
           <h2 className="text-3xl sm:text-[38px] font-bold text-[#172A38]">
             Technical &amp; Delivery Capabilities
           </h2>
+
           <p className="mt-3 text-[15.5px] text-[#7E909E]">
             Expand each category to inspect detailed skills, compliance frameworks and typical
             delivery work.
@@ -327,7 +329,8 @@ export function CapabilitiesSection() {
         </div>
 
         <div className="space-y-4">
-          {/* Category 1: Digital, Cloud & AI */}
+
+          {/* CATEGORY 01: DIGITAL, CLOUD & AI */}
           <div className="border border-[#DCE5EA] rounded-2xl overflow-hidden shadow-xs">
             <button
               type="button"
@@ -342,11 +345,7 @@ export function CapabilitiesSection() {
                   Digital, Cloud &amp; AI
                 </h3>
               </div>
-              <ChevronDown
-                className={`w-5 h-5 text-[#00C8C8] transition-transform ${
-                  expandedCat === 'digital' ? 'rotate-180' : ''
-                }`}
-              />
+              <ChevronDown className={`w-5 h-5 text-[#00C8C8] transition-transform ${expandedCat === 'digital' ? 'rotate-180' : ''}`} />
             </button>
 
             {expandedCat === 'digital' && (
@@ -377,10 +376,7 @@ export function CapabilitiesSection() {
                     work: 'Invoice processing agents, knowledge assistants, process automation',
                   },
                 ].map((item) => (
-                  <div
-                    key={item.title}
-                    className="p-6 rounded-xl bg-[#F3F7F9] border border-[#DCE5EA] hover:border-[#00C8C8] transition-colors space-y-3"
-                  >
+                  <div key={item.title} className="p-6 rounded-xl bg-[#F3F7F9] border border-[#DCE5EA] hover:border-[#00C8C8] transition-colors space-y-3">
                     <h4 className="text-lg font-bold text-[#172A38]">{item.title}</h4>
                     <p className="text-[14px] text-[#172A38]/85">{item.desc}</p>
                     <div className="pt-2 border-t border-[#DCE5EA] text-[13px] space-y-1">
@@ -399,7 +395,7 @@ export function CapabilitiesSection() {
             )}
           </div>
 
-          {/* Category 2: E-Invoice, Compliance & ERP */}
+          {/* CATEGORY 02: E-INVOICE, COMPLIANCE & ERP */}
           <div className="border border-[#DCE5EA] rounded-2xl overflow-hidden shadow-xs">
             <button
               type="button"
@@ -414,42 +410,21 @@ export function CapabilitiesSection() {
                   E-Invoice, Compliance &amp; ERP
                 </h3>
               </div>
-              <ChevronDown
-                className={`w-5 h-5 text-[#00C8C8] transition-transform ${
-                  expandedCat === 'einvoice' ? 'rotate-180' : ''
-                }`}
-              />
+              <ChevronDown className={`w-5 h-5 text-[#00C8C8] transition-transform ${expandedCat === 'einvoice' ? 'rotate-180' : ''}`} />
             </button>
 
             {expandedCat === 'einvoice' && (
               <div className="p-6 sm:p-8 bg-white border-t border-[#DCE5EA] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
                 {[
-                  {
-                    title: 'E-Invoicing',
-                    items: ['Invoice generation', 'Validation', 'Submission'],
-                  },
-                  {
-                    title: 'Tax Compliance',
-                    items: ['Reporting', 'Reconciliation', 'Audit trail'],
-                  },
-                  {
-                    title: 'ERP Integration',
-                    items: ['Connecting invoicing and tax data to ERP systems'],
-                  },
-                  {
-                    title: 'Enterprise Applications',
-                    items: ['ERP', 'CRM', 'Workflow automation'],
-                  },
+                  { title: 'E-Invoicing', items: ['Invoice generation', 'Validation', 'Submission'] },
+                  { title: 'Tax Compliance', items: ['Reporting', 'Reconciliation', 'Audit trail'] },
+                  { title: 'ERP Integration', items: ['Connecting invoicing and tax data to ERP systems'] },
+                  { title: 'Enterprise Applications', items: ['ERP', 'CRM', 'Workflow automation'] },
                 ].map((item) => (
-                  <div
-                    key={item.title}
-                    className="p-5 rounded-xl bg-[#F3F7F9] border border-[#DCE5EA] hover:border-[#00C8C8] transition-colors"
-                  >
+                  <div key={item.title} className="p-5 rounded-xl bg-[#F3F7F9] border border-[#DCE5EA] hover:border-[#00C8C8] transition-colors">
                     <h4 className="text-lg font-bold text-[#172A38] mb-3">{item.title}</h4>
                     <ul className="space-y-1.5 text-[14px] text-[#7E909E]">
-                      {item.items.map((i) => (
-                        <li key={i}>• {i}</li>
-                      ))}
+                      {item.items.map((i) => <li key={i}>• {i}</li>)}
                     </ul>
                   </div>
                 ))}
@@ -457,70 +432,7 @@ export function CapabilitiesSection() {
             )}
           </div>
 
-          {/* Category 3: Cybersecurity & Operations */}
-          <div className="border border-[#DCE5EA] rounded-2xl overflow-hidden shadow-xs">
-            <button
-              type="button"
-              onClick={() => toggleCat('security')}
-              className="w-full p-6 bg-[#F3F7F9] hover:bg-[#EDF3F6] text-left flex items-center justify-between gap-4 cursor-pointer transition-colors"
-            >
-              <div>
-                <span className="text-[11.5px] font-bold uppercase tracking-wider text-[#00AFAF]">
-                  03 / Category
-                </span>
-                <h3 className="text-xl sm:text-2xl font-bold text-[#172A38] mt-0.5">
-                  Cybersecurity &amp; Operations
-                </h3>
-              </div>
-              <ChevronDown
-                className={`w-5 h-5 text-[#00C8C8] transition-transform ${
-                  expandedCat === 'security' ? 'rotate-180' : ''
-                }`}
-              />
-            </button>
-
-            {expandedCat === 'security' && (
-              <div className="p-6 sm:p-8 bg-white border-t border-[#DCE5EA] grid grid-cols-1 lg:grid-cols-2 gap-6">
-                <div className="p-6 rounded-xl bg-[#071B2A] border border-[#1C3B4E] text-[#F7FAFC] space-y-4">
-                  <div className="flex items-center justify-between gap-2">
-                    <h4 className="text-xl font-bold">Cybersecurity</h4>
-                    <span className="inline-flex items-center gap-1 text-[12px] font-semibold text-[#00C8C8]">
-                      <Shield className="w-4 h-4" />
-                      <span>With Endurance Security</span>
-                    </span>
-                  </div>
-                  <ul className="space-y-2 text-[14px] text-[#F7FAFC]/85">
-                    <li>• Security, risk and vulnerability assessments</li>
-                    <li>• Penetration testing</li>
-                    <li>• Zero Trust, identity and access management, data protection</li>
-                    <li>• Threat monitoring, incident response and security operations</li>
-                  </ul>
-                  <div className="pt-3 border-t border-[#1C3B4E] flex flex-wrap gap-2">
-                    {['ISO 27001', 'SOC 2', 'GDPR', 'HIPAA', 'PCI DSS'].map((std) => (
-                      <span
-                        key={std}
-                        className="px-2.5 py-1 text-[12px] font-semibold bg-[#102C40] border border-[#1C3B4E] text-[#00C8C8] rounded-md"
-                      >
-                        {std}
-                      </span>
-                    ))}
-                  </div>
-                </div>
-
-                <div className="p-6 rounded-xl bg-[#F3F7F9] border border-[#DCE5EA] space-y-4">
-                  <h4 className="text-xl font-bold text-[#172A38]">Managed Services</h4>
-                  <ul className="space-y-2.5 text-[14.5px] text-[#172A38]">
-                    <li>• Application managed services: L1, L2, L3 support</li>
-                    <li>• Cloud managed services: infrastructure, backup and recovery</li>
-                    <li>• DevSecOps: CI/CD, infrastructure as code, secure releases</li>
-                    <li>• Site reliability engineering and capacity planning</li>
-                  </ul>
-                </div>
-              </div>
-            )}
-          </div>
-
-          {/* Category 4: Consulting, GCC & Offshore */}
+          {/* CATEGORY 03: CONSULTING, GCC & OFFSHORE */}
           <div className="border border-[#DCE5EA] rounded-2xl overflow-hidden shadow-xs">
             <button
               type="button"
@@ -529,41 +441,29 @@ export function CapabilitiesSection() {
             >
               <div>
                 <span className="text-[11.5px] font-bold uppercase tracking-wider text-[#00AFAF]">
-                  04 / Category
+                  03 / Category
                 </span>
                 <h3 className="text-xl sm:text-2xl font-bold text-[#172A38] mt-0.5">
                   Consulting, GCC &amp; Offshore
                 </h3>
               </div>
-              <ChevronDown
-                className={`w-5 h-5 text-[#00C8C8] transition-transform ${
-                  expandedCat === 'consulting' ? 'rotate-180' : ''
-                }`}
-              />
+              <ChevronDown className={`w-5 h-5 text-[#00C8C8] transition-transform ${expandedCat === 'consulting' ? 'rotate-180' : ''}`} />
             </button>
 
             {expandedCat === 'consulting' && (
               <div className="p-6 sm:p-8 bg-white border-t border-[#DCE5EA] space-y-6">
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
                   <div className="p-5 rounded-xl bg-[#F3F7F9] border border-[#DCE5EA]">
-                    <h4 className="text-lg font-bold text-[#172A38] mb-2">
-                      Professional Consulting
-                    </h4>
-                    <p className="text-[14px] text-[#7E909E]">
-                      Roadmaps, operating models, PMO and governance.
-                    </p>
+                    <h4 className="text-lg font-bold text-[#172A38] mb-2">Professional Consulting</h4>
+                    <p className="text-[14px] text-[#7E909E]">Roadmaps, operating models, PMO and governance.</p>
                   </div>
                   <div className="p-5 rounded-xl bg-[#F3F7F9] border border-[#DCE5EA]">
                     <h4 className="text-lg font-bold text-[#172A38] mb-2">GCC &amp; BOT Services</h4>
-                    <p className="text-[14px] text-[#7E909E]">
-                      Build-Operate-Transfer and Managed GCCs.
-                    </p>
+                    <p className="text-[14px] text-[#7E909E]">Build-Operate-Transfer and Managed GCCs.</p>
                   </div>
                   <div className="p-5 rounded-xl bg-[#F3F7F9] border border-[#DCE5EA]">
                     <h4 className="text-lg font-bold text-[#172A38] mb-2">Offshore Teams</h4>
-                    <p className="text-[14px] text-[#7E909E]">
-                      Dedicated teams and specialist staffing.
-                    </p>
+                    <p className="text-[14px] text-[#7E909E]">Dedicated teams and specialist staffing.</p>
                   </div>
                 </div>
 
@@ -573,10 +473,7 @@ export function CapabilitiesSection() {
                   </div>
                   <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
                     {ENGAGEMENT_MODELS_GENERAL.map((m) => (
-                      <div
-                        key={m.title}
-                        className="p-4 rounded-xl border border-[#DCE5EA] bg-[#F3F7F9] text-[13.5px]"
-                      >
+                      <div key={m.title} className="p-4 rounded-xl border border-[#DCE5EA] bg-[#F3F7F9] text-[13.5px]">
                         <div className="font-bold text-[#172A38] mb-1">{m.title}</div>
                         <div className="text-[#7E909E]">{m.suitedFor}</div>
                         <div className="text-[#00AFAF] font-medium mt-1.5">{m.output}</div>
@@ -587,7 +484,8 @@ export function CapabilitiesSection() {
               </div>
             )}
           </div>
-          {/* Category 5: Testing & Quality Assurance */}
+
+          {/* CATEGORY 04: TESTING & QUALITY ASSURANCE */}
           <div className="border border-[#DCE5EA] rounded-2xl overflow-hidden shadow-xs">
             <button
               type="button"
@@ -596,18 +494,14 @@ export function CapabilitiesSection() {
             >
               <div>
                 <span className="text-[11.5px] font-bold uppercase tracking-wider text-[#00AFAF]">
-                  05 / Category
+                  04 / Category
                 </span>
                 <h3 className="text-xl sm:text-2xl font-bold text-[#172A38] mt-0.5 flex items-center gap-2.5">
                   <span>Testing &amp; Quality Assurance</span>
                   <ClipboardCheck className="w-5 h-5 text-[#00C8C8]" />
                 </h3>
               </div>
-              <ChevronDown
-                className={`w-5 h-5 text-[#00C8C8] transition-transform ${
-                  expandedCat === 'testing' ? 'rotate-180' : ''
-                }`}
-              />
+              <ChevronDown className={`w-5 h-5 text-[#00C8C8] transition-transform ${expandedCat === 'testing' ? 'rotate-180' : ''}`} />
             </button>
 
             {expandedCat === 'testing' && (
@@ -650,23 +544,75 @@ export function CapabilitiesSection() {
                     ],
                   },
                 ].map((group) => (
-                  <div
-                    key={group.title}
-                    className="p-5 rounded-xl bg-[#F3F7F9] border border-[#DCE5EA] hover:border-[#00C8C8] transition-colors"
-                  >
+                  <div key={group.title} className="p-5 rounded-xl bg-[#F3F7F9] border border-[#DCE5EA] hover:border-[#00C8C8] transition-colors">
                     <h4 className="text-lg font-bold text-[#172A38] mb-3 pb-2 border-b border-[#DCE5EA]">
                       {group.title}
                     </h4>
                     <ul className="space-y-1.5 text-[14px] text-[#7E909E]">
-                      {group.items.map((item) => (
-                        <li key={item}>• {item}</li>
-                      ))}
+                      {group.items.map((item) => <li key={item}>• {item}</li>)}
                     </ul>
                   </div>
                 ))}
               </div>
             )}
           </div>
+
+          {/* CATEGORY 05: CYBERSECURITY & OPERATIONS */}
+          <div className="border border-[#DCE5EA] rounded-2xl overflow-hidden shadow-xs">
+            <button
+              type="button"
+              onClick={() => toggleCat('security')}
+              className="w-full p-6 bg-[#F3F7F9] hover:bg-[#EDF3F6] text-left flex items-center justify-between gap-4 cursor-pointer transition-colors"
+            >
+              <div>
+                <span className="text-[11.5px] font-bold uppercase tracking-wider text-[#00AFAF]">
+                  05 / Category
+                </span>
+                <h3 className="text-xl sm:text-2xl font-bold text-[#172A38] mt-0.5">
+                  Cybersecurity &amp; Operations
+                </h3>
+              </div>
+              <ChevronDown className={`w-5 h-5 text-[#00C8C8] transition-transform ${expandedCat === 'security' ? 'rotate-180' : ''}`} />
+            </button>
+
+            {expandedCat === 'security' && (
+              <div className="p-6 sm:p-8 bg-white border-t border-[#DCE5EA] grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <div className="p-6 rounded-xl bg-[#071B2A] border border-[#1C3B4E] text-[#F7FAFC] space-y-4">
+                  <div className="flex items-center justify-between gap-2">
+                    <h4 className="text-xl font-bold">Cybersecurity</h4>
+                    <span className="inline-flex items-center gap-1 text-[12px] font-semibold text-[#00C8C8]">
+                      <Shield className="w-4 h-4" />
+                      <span>With Endurance Security</span>
+                    </span>
+                  </div>
+                  <ul className="space-y-2 text-[14px] text-[#F7FAFC]/85">
+                    <li>• Security, risk and vulnerability assessments</li>
+                    <li>• Penetration testing</li>
+                    <li>• Zero Trust, identity and access management, data protection</li>
+                    <li>• Threat monitoring, incident response and security operations</li>
+                  </ul>
+                  <div className="pt-3 border-t border-[#1C3B4E] flex flex-wrap gap-2">
+                    {['ISO 27001', 'SOC 2', 'GDPR', 'HIPAA', 'PCI DSS'].map((std) => (
+                      <span key={std} className="px-2.5 py-1 text-[12px] font-semibold bg-[#102C40] border border-[#1C3B4E] text-[#00C8C8] rounded-md">
+                        {std}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+
+                <div className="p-6 rounded-xl bg-[#F3F7F9] border border-[#DCE5EA] space-y-4">
+                  <h4 className="text-xl font-bold text-[#172A38]">Managed Services</h4>
+                  <ul className="space-y-2.5 text-[14.5px] text-[#172A38]">
+                    <li>• Application managed services: L1, L2, L3 support</li>
+                    <li>• Cloud managed services: infrastructure, backup and recovery</li>
+                    <li>• DevSecOps: CI/CD, infrastructure as code, secure releases</li>
+                    <li>• Site reliability engineering and capacity planning</li>
+                  </ul>
+                </div>
+              </div>
+            )}
+          </div>
+
         </div>
       </div>
     </section>

@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "company": "Empresa",
+    "about": "Sobre Nosotros",
+    "journey": "Nuestra Trayectoria",
+    "trackRecord": "Experiencia",
+    "whySigmaSoft": "Por qué SigmaSoft",
+    "careers": "Carreras",
+    "services": "Servicios",
+    "whatWeDo": "Qué Hacemos",
+    "capabilities": "Nuestras Capacidades",
+    "partners": "Nuestros Socios",
+    "gcc": "Soluciones GCC",
+    "industries": "Sectores",
+    "leadership": "Liderazgo",
+    "contact": "Contáctenos",
+    "aboutDescription": "Quiénes somos, visión, misión y valores",
+    "journeyDescription": "Nuestra evolución desde 2015",
+    "trackRecordDescription": "Resultados y proyectos seleccionados",
+    "whySigmaSoftDescription": "Seis ventajas principales",
+    "careersDescription": "Explora oportunidades y únete a nuestro equipo",
+    "whatWeDoDescription": "Tres áreas principales de práctica",
+    "capabilitiesDescription": "Ingeniería, nube, IA, ERP y seguridad",
+    "partnersDescription": "Alianzas estratégicas y tecnológicas"
+  },
+  "language": {
+    "select": "Seleccionar idioma"
+  },
+  "hero": {
+  "eyebrow": "Consultoría y desarrollo de tecnología empresarial",
+  "headingFirst": "Tecnología",
+  "headingMiddle": ", Ingeniería y ",
+  "headingLast": "Entrega Offshore",
+  "subtitle": "Su socio ágil y de confianza en tecnología digital, datos, IA y transformación global",
+  "contactButton": "Contáctenos",
+  "exploreButton": "Explore nuestras capacidades",
+  "pillarsTitle": "Áreas principales de especialización y entrega",
+  "location": "EE. UU. e Hyderabad",
+  "offerings": {
+    "digital": {
+      "title": "Digital, Nube e IA",
+      "subtitle": "Ingeniería de productos, nube, datos e IA generativa"
+    },
+    "gcc": {
+      "title": "GCC como servicio",
+      "subtitle": "Construir, operar y transferir desde Hyderabad"
+    },
+    "erp": {
+      "title": "Facturación electrónica y ERP",
+      "subtitle": "Socio certificado de implementación de Avalara"
+    },
+    "security": {
+      "title": "Ciberseguridad y operaciones gestionadas",
+      "subtitle": "Servicios prestados con Endurance Security"
+    }
+  }
+}
+}

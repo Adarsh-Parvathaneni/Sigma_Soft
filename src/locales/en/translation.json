@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "Home",
+    "company": "Company",
+    "about": "About Us",
+    "journey": "Our Journey",
+    "trackRecord": "Track Record",
+    "whySigmaSoft": "Why SigmaSoft",
+    "careers": "Careers",
+    "services": "Services",
+    "whatWeDo": "What We Do",
+    "capabilities": "Our Capabilities",
+    "partners": "Our Partners",
+    "gcc": "GCC Solutions",
+    "industries": "Industries",
+    "leadership": "Leadership",
+    "contact": "Contact Us",
+    "aboutDescription": "Who we are, vision, mission & values",
+    "journeyDescription": "Our evolution since 2015",
+    "trackRecordDescription": "Metrics & selected client work",
+    "whySigmaSoftDescription": "Six core differentiators",
+    "careersDescription": "Explore opportunities and join our team",
+    "whatWeDoDescription": "Three core practice areas",
+    "capabilitiesDescription": "Engineering, cloud, AI, ERP & security",
+    "partnersDescription": "Strategic & technology partnerships"
+  },
+  "language": {
+    "select": "Select Language"
+  },
+  "hero": {
+  "eyebrow": "Enterprise Technology Consulting & Engineering",
+  "headingFirst": "Technology",
+  "headingMiddle": ", Engineering and ",
+  "headingLast": "Offshore Delivery",
+  "subtitle": "Your Agile & Trusted Partner in Digital, Data, AI, and Global Transformation",
+  "contactButton": "Contact Us",
+  "exploreButton": "Explore Our Capabilities",
+  "pillarsTitle": "Core Practice & Delivery Pillars",
+  "location": "US & Hyderabad",
+  "offerings": {
+    "digital": {
+      "title": "Digital, Cloud & AI",
+      "subtitle": "Product engineering, cloud, data & generative AI"
+    },
+    "gcc": {
+      "title": "GCC-as-a-Service",
+      "subtitle": "Build-Operate-Transfer from Hyderabad"
+    },
+    "erp": {
+      "title": "E-Invoicing & ERP",
+      "subtitle": "Avalara Certified Implementation Partner"
+    },
+    "security": {
+      "title": "Cybersecurity & Managed Ops",
+      "subtitle": "Delivered with Endurance Security"
+    }
+  }
+}
+}

@@ -1,0 +1,59 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "company": "Entreprise",
+    "about": "À propos",
+    "journey": "Notre parcours",
+    "trackRecord": "Nos réalisations",
+    "whySigmaSoft": "Pourquoi SigmaSoft",
+    "careers": "Carrières",
+    "services": "Services",
+    "whatWeDo": "Nos activités",
+    "capabilities": "Nos compétences",
+    "partners": "Nos partenaires",
+    "gcc": "Solutions GCC",
+    "industries": "Secteurs",
+    "leadership": "Direction",
+    "contact": "Contactez-nous",
+    "aboutDescription": "Qui nous sommes, notre vision, mission et valeurs",
+    "journeyDescription": "Notre évolution depuis 2015",
+    "trackRecordDescription": "Nos résultats et projets sélectionnés",
+    "whySigmaSoftDescription": "Six avantages distinctifs",
+    "careersDescription": "Découvrez les opportunités et rejoignez notre équipe",
+    "whatWeDoDescription": "Trois domaines d'activité principaux",
+    "capabilitiesDescription": "Ingénierie, cloud, IA, ERP et cybersécurité",
+    "partnersDescription": "Partenariats stratégiques et technologiques"
+  },
+  "language": {
+    "select": "Choisir la langue"
+  },
+  "hero": {
+  "eyebrow": "Conseil et ingénierie en technologies d'entreprise",
+  "headingFirst": "Technologie",
+  "headingMiddle": ", Ingénierie et ",
+  "headingLast": "Livraison Offshore",
+  "subtitle": "Votre partenaire agile et de confiance en numérique, données, IA et transformation mondiale",
+  "contactButton": "Contactez-nous",
+  "exploreButton": "Découvrez nos compétences",
+  "pillarsTitle": "Domaines d'expertise et de prestation",
+  "location": "États-Unis et Hyderabad",
+  "offerings": {
+    "digital": {
+      "title": "Numérique, Cloud et IA",
+      "subtitle": "Ingénierie produit, cloud, données et IA générative"
+    },
+    "gcc": {
+      "title": "GCC en tant que service",
+      "subtitle": "Construire, exploiter et transférer depuis Hyderabad"
+    },
+    "erp": {
+      "title": "Facturation électronique et ERP",
+      "subtitle": "Partenaire certifié d'implémentation Avalara"
+    },
+    "security": {
+      "title": "Cybersécurité et opérations gérées",
+      "subtitle": "Services fournis avec Endurance Security"
+    }
+  }
+}
+}
