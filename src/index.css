@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-navy: #071B2A;
+  --color-dark-navy: #0B2233;
+  --color-card-dark: #102C40;
+  --color-charcoal: #172A38;
+  --color-muted-grey: #7E909E;
+  --color-off-white: #F3F7F9;
+  --color-turquoise: #00C8C8;
+  --color-turquoise-dark: #00AFAF;
+  --color-border-dark: #1C3B4E;
+  --color-border-light: #DCE5EA;
+  --font-heading: "Manrope", system-ui, -apple-system, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    color: #172A38;
+    background-color: #F3F7F9;
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    letter-spacing: -0.02em;
+  }
+}
+
+.container-corporate {
+  width: 100%;
+  max-width: 1320px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .container-corporate {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+@media (min-width: 1280px) {
+  .container-corporate {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+}
+
+/* Subtle architectural grid background for dark sections */
+.bg-architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
+
+.bg-architectural-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(7, 27, 51, 0.04) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(7, 27, 51, 0.04) 1px, transparent 1px);
+  background-size: 64px 64px;
+}
