@@ -281,39 +281,38 @@ export function PartnersSection() {
               cloud solutions and actionable analytics.
             </p>
           </div>
-          
-<div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-5">
-  {TECHNOLOGY_PARTNERS.map((tech, idx) => (
-    <div
-      key={tech.name}
-      className={`lg:col-span-2 bg-[#F3F7F9] p-6 rounded-xl border border-[#DCE5EA] hover:border-[#00C8C8] transition-all duration-200 ${
-        idx === 3
-          ? 'lg:col-start-2'
-          : idx === 4
-            ? 'lg:col-start-4'
-            : ''
-      }`}
-    >
-      <div className="flex items-center gap-2.5 mb-2.5">
-        {tech.name === 'Microsoft' && <MicrosoftMark />}
-        <h4 className="text-lg font-bold text-[#172A38]">
-          {tech.name}
-        </h4>
-      </div>
 
-      <p className="text-[14px] text-[#7E909E] leading-relaxed">
-        {tech.description}
-      </p>
-    </div>
-  ))}
-</div>
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-5">
+            {TECHNOLOGY_PARTNERS.map((tech, idx) => (
+              <div
+                key={tech.name}
+                className={`lg:col-span-2 bg-[#F3F7F9] p-6 rounded-xl border border-[#DCE5EA] hover:border-[#00C8C8] transition-all duration-200 ${
+                  idx === 3
+                    ? 'lg:col-start-2'
+                    : idx === 4
+                      ? 'lg:col-start-4'
+                      : ''
+                }`}
+              >
+                <div className="flex items-center gap-2.5 mb-2.5">
+                  {tech.name === 'Microsoft' && <MicrosoftMark />}
+                  <h4 className="text-lg font-bold text-[#172A38]">
+                    {tech.name}
+                  </h4>
+                </div>
+
+                <p className="text-[14px] text-[#7E909E] leading-relaxed">
+                  {tech.description}
+                </p>
+              </div>
+            ))}
+          </div>
 
         </div>
       </div>
     </section>
   );
 }
-
 /* 11. WHY SIGMASOFT — Dark Navy (#0B2233) with 6-Card Layout (2 cols md, 3 cols lg) */
 export function WhySigmaSoftSection() {
   return (

@@ -400,7 +400,7 @@ export function Navbar() {
                 type="button"
                 onClick={() => setLanguageOpen(!languageOpen)}
                 className="flex items-center gap-2 px-3 py-2 rounded-lg border border-[#315064] text-[#F7FAFC] hover:border-[#00C8C8] hover:text-[#00C8C8] transition-all text-[13px] font-medium"
-                aria-label="Select website language"
+                aria-label={t('language.select')}
                 aria-expanded={languageOpen}
               >
                 <Languages className="w-4 h-4" />
@@ -456,7 +456,7 @@ export function Navbar() {
               type="button"
               onClick={() => setMobileOpen(!mobileOpen)}
               className="lg:hidden p-2 rounded-[4px] text-white hover:bg-white/10 transition-colors"
-              aria-label="Toggle navigation menu"
+              aria-label={t('nav.toggleMenu')}
               aria-expanded={mobileOpen}
             >
               {mobileOpen ? (
@@ -514,7 +514,7 @@ export function Navbar() {
                           )
                         }
                         className="p-2 text-white/70 hover:text-white"
-                        aria-label={`Expand ${item.label}`}
+                        aria-label={t('nav.expand', { item: item.label })}
                       >
                         <ChevronDown
                           className={`w-4 h-4 transition-transform ${

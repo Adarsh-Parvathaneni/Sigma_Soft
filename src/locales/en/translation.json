@@ -22,38 +22,722 @@
     "careersDescription": "Explore opportunities and join our team",
     "whatWeDoDescription": "Three core practice areas",
     "capabilitiesDescription": "Engineering, cloud, AI, ERP & security",
-    "partnersDescription": "Strategic & technology partnerships"
+    "partnersDescription": "Strategic & technology partnerships",
+    "industriesDescription": "Industries and sectors we serve"
   },
   "language": {
     "select": "Select Language"
   },
   "hero": {
-  "eyebrow": "Enterprise Technology Consulting & Engineering",
-  "headingFirst": "Technology",
-  "headingMiddle": ", Engineering and ",
-  "headingLast": "Offshore Delivery",
-  "subtitle": "Your Agile & Trusted Partner in Digital, Data, AI, and Global Transformation",
-  "contactButton": "Contact Us",
-  "exploreButton": "Explore Our Capabilities",
-  "pillarsTitle": "Core Practice & Delivery Pillars",
-  "location": "US & Hyderabad",
-  "offerings": {
-    "digital": {
-      "title": "Digital, Cloud & AI",
-      "subtitle": "Product engineering, cloud, data & generative AI"
+    "eyebrow": "Enterprise Technology Consulting & Engineering",
+    "headingFirst": "Technology",
+    "headingMiddle": ", Engineering and ",
+    "headingLast": "Offshore Delivery",
+    "subtitle": "Your Agile & Trusted Partner in Digital, Data, AI, and Global Transformation",
+    "contactButton": "Contact Us",
+    "exploreButton": "Explore Our Capabilities",
+    "pillarsTitle": "Core Practice & Delivery Pillars",
+    "location": "US & Hyderabad",
+    "offerings": {
+      "digital": {
+        "title": "Digital, Cloud & AI",
+        "subtitle": "Product engineering, cloud, data & generative AI"
+      },
+      "gcc": {
+        "title": "GCC-as-a-Service",
+        "subtitle": "Build-Operate-Transfer from Hyderabad"
+      },
+      "erp": {
+        "title": "E-Invoicing & ERP",
+        "subtitle": "Avalara Certified Implementation Partner"
+      },
+      "security": {
+        "title": "Cybersecurity & Managed Ops",
+        "subtitle": "Delivered with Endurance Security"
+      }
+    }
+  },
+  "footer": {
+    "description": "Technology consulting and engineering company specializing in Digital Engineering, Cloud Transformation, Data, AI, E-Invoicing, Compliance, GCCs and Offshore Delivery.",
+    "company": "Company",
+    "services": "Services & Solutions",
+    "contact": "Contact",
+    "rights": "All rights reserved.",
+    "tagline": "SigmaSoft | Digital, Data, AI & Global Transformation",
+    "links": {
+      "about": "About Us",
+      "journey": "Our Journey",
+      "trackRecord": "Track Record",
+      "leadership": "Leadership",
+      "partners": "Our Partners",
+      "whySigmaSoft": "Why SigmaSoft",
+      "whatWeDo": "What We Do",
+      "gcc": "GCC Solutions",
+      "capabilities": "Our Capabilities",
+      "industries": "Industries",
+      "contact": "Contact Us"
+    }
+  },
+  "company": {
+    "about": {
+      "eyebrow": "Who We Are",
+      "heading": "A Technology Partner Built Around Enterprise Needs",
+      "paragraph1": "SigmaSoft is a technology consulting and engineering company established in the United States in 2015. We work with enterprise organizations to deliver technology solutions, engineering capabilities and transformation initiatives.",
+      "paragraph2": "Our experience spans enterprise platforms, digital engineering, cloud, data, AI, cybersecurity and Global Capability Center delivery. We combine consulting expertise with practical execution to support organizations throughout their technology journey.",
+      "certification": "An Avalara Certified Implementation Partner, supporting enterprise e-invoicing and ERP initiatives.",
+      "visionTitle": "Our Vision",
+      "vision": "To be a trusted global technology partner, enabling organizations to achieve meaningful business outcomes through technology and engineering.",
+      "missionTitle": "Our Mission",
+      "mission": "To deliver reliable, scalable and practical technology solutions through engineering excellence, collaboration and long-term partnerships.",
+      "valuesTitle": "Our Core Values",
+      "values": {
+        "0": {
+          "name": "Customer Success",
+          "description": "We focus on understanding customer needs and delivering outcomes that create lasting value."
+        },
+        "1": {
+          "name": "Innovation",
+          "description": "We continuously explore new technologies and approaches to solve evolving business challenges."
+        },
+        "2": {
+          "name": "Excellence",
+          "description": "We maintain high standards across engineering, delivery, quality and client engagement."
+        },
+        "3": {
+          "name": "Integrity",
+          "description": "We build relationships through transparency, accountability and ethical practices."
+        },
+        "4": {
+          "name": "Collaboration",
+          "description": "We work closely with clients and teams, sharing knowledge and responsibility to achieve common goals."
+        }
+      }
     },
+    "journey": {
+      "eyebrow": "Our History",
+      "heading": "Our Journey Since 2015",
+      "keyHighlights": "Key Highlights",
+      "closingStatement": "Eleven years of consulting and delivery for enterprise clients in the US, now with our own delivery center in Hyderabad.",
+      "milestones": {
+        "2015": {
+          "title": "Founded",
+          "summary": "Technology consulting firm started in the US, serving enterprise IT teams.",
+          "tags": {
+            "0": "US Founding",
+            "1": "Enterprise IT"
+          },
+          "details": {
+            "0": "Established in 2015 in the United States as a technology consulting and engineering firm.",
+            "1": "Focused on serving enterprise IT teams across core business systems and data initiatives."
+          }
+        },
+        "enterprise-programs": {
+          "title": "Enterprise Programs",
+          "summary": "Oracle, Microsoft, Salesforce and BI work for healthcare, finance and telecom clients.",
+          "tags": {
+            "0": "Oracle",
+            "1": "Microsoft",
+            "2": "Salesforce",
+            "3": "BI"
+          },
+          "details": {
+            "0": "Delivered Oracle, Microsoft, Salesforce and business intelligence programs.",
+            "1": "Supported enterprise clients across healthcare, financial services, retail, telecom and the public sector."
+          }
+        },
+        "first-gcc": {
+          "title": "First GCC Build",
+          "summary": "India R&D center for a global healthcare wearables company, under a BOT model.",
+          "tags": {
+            "0": "Healthcare",
+            "1": "BOT Model",
+            "2": "96% Retention"
+          },
+          "details": {
+            "0": "Built an India R&D center for a global healthcare wearables company under a Build-Operate-Transfer (BOT) model.",
+            "1": "Achieved over 96% team retention across cross-functional architects, developers, DevOps and agile leaders."
+          }
+        },
+        "fintech-bot": {
+          "title": "Fintech BOT",
+          "summary": "Payment platform team built, run and transferred to the client over 24 months.",
+          "tags": {
+            "0": "Fintech",
+            "1": "24-Month BOT",
+            "2": "92% Retention"
+          },
+          "details": {
+            "0": "Built, operated and transferred a secure payment gateway engineering organization in India over 24 months.",
+            "1": "Achieved 92% technical team retention and 100% leadership and operations retention at handover."
+          }
+        },
+        "mobility-platform": {
+          "title": "Mobility Platform",
+          "summary": "Ride and logistics platform engineered from scratch, launched and handed over.",
+          "tags": {
+            "0": "Product Engineering",
+            "1": "Full IP Transfer"
+          },
+          "details": {
+            "0": "Engineered a greenfield ride and logistics platform from scratch through production launch.",
+            "1": "Transferred teams, assets, software and full IP to the client with continued rollout partnership."
+          }
+        },
+        "2026": {
+          "title": "India Delivery and Partnerships",
+          "summary": "Global Development and Capability Center opened in Madhapur, Hyderabad.",
+          "tags": {
+            "0": "Hyderabad GCC",
+            "1": "Avalara",
+            "2": "Zenious",
+            "3": "Endurance Security"
+          },
+          "details": {
+            "0": "Opened SigmaSoft's Global Development and Capability Center in Madhapur, Hyderabad.",
+            "1": "Established strategic partnerships with Avalara, Zenious and Endurance Security."
+          }
+        }
+      }
+    },
+    "trackRecord": {
+      "eyebrow": "Track Record",
+      "heading": "SigmaSoft in Numbers",
+      "metrics": {
+        "0": {
+          "description": "In enterprise technology consulting, since 2015."
+        },
+        "1": {
+          "description": "Enterprise clients, including Fortune 500 companies."
+        },
+        "2": {
+          "description": "Industries served, from healthcare to the public sector."
+        },
+        "3": {
+          "description": "Team retention at a healthcare R&D center built under BOT."
+        },
+        "4": {
+          "description": "Technical team retention on a fintech BOT program."
+        },
+        "5": {
+          "description": "From setup to handover on two BOT programs."
+        }
+      },
+      "caseStudiesTitle": "Selected Client Work",
+      "caseStudiesDescription": "Select any case study to inspect the full challenge, execution and value delivered.",
+      "viewCaseStudy": "View Full Case Study",
+      "ctaTitle": "Working on something similar?",
+      "ctaDescription": "Write to {{email}} for the full case study or a reference call.",
+      "contactButton": "Contact Us",
+      "modal": {
+        "eyebrow": "Case Study",
+        "close": "Close case study",
+        "challenge": "Business Challenge"
+      },
+      "cases": {
+        "healthcare-rnd": {
+          "category": "HEALTHCARE",
+          "shortTitle": "Healthcare R&D Center",
+          "title": "Building a Global Healthcare R&D Center",
+          "summary": "Global wearables company. India R&D center built under BOT, with 96% team retention.",
+          "highlightMetric": "96% Team Retention",
+          "challenge": "A global healthcare wearables company needed an India R&D center with captive-like ownership, operational control and a structured transition path.",
+          "columns": {
+            "0": {
+              "heading": "Engagement Model",
+              "items": {
+                "0": "Build-Operate-Transfer (BOT) for long-term teams and infrastructure",
+                "1": "Managed FP/T&M delivery for short-term projects",
+                "2": "24-month transition and change-control plan"
+              }
+            },
+            "1": {
+              "heading": "Execution",
+              "items": {
+                "0": "Client-aligned governance, SLAs and SOPs",
+                "1": "Secure, scalable workplace and technology operations",
+                "2": "Hiring, onboarding and skills development",
+                "3": "Enterprise, mobile, cloud, DevOps and data engineering"
+              }
+            },
+            "2": {
+              "heading": "Value Delivered",
+              "items": {
+                "0": "R&D team formed with over 96% retention",
+                "1": "Cross-functional architects, developers, DevOps and agile leaders",
+                "2": "Autonomous operating culture and clear IP ownership framework"
+              }
+            }
+          }
+        },
+        "fintech": {
+          "category": "FINTECH",
+          "shortTitle": "Fintech Payment Platform",
+          "title": "Launching a Scalable Payment Platform",
+          "summary": "Payment gateway in India, built, run and transferred in 24 months. 92% technical retention.",
+          "highlightMetric": "92% Technical Retention",
+          "challenge": "A financial services company needed a secure payment gateway in India, with local regulatory compliance, infrastructure and engineering teams.",
+          "columns": {
+            "0": {
+              "heading": "Build | Months 1–6",
+              "items": {
+                "0": "Set up offices, IT infrastructure and network security",
+                "1": "Hire Java, Spring Boot, React, cloud and DevSecOps teams",
+                "2": "Establish agile delivery metrics and knowledge transfer"
+              }
+            },
+            "1": {
+              "heading": "Operate | Months 7–21",
+              "items": {
+                "0": "Ramp up engineering, product and support teams",
+                "1": "Manage operations, training and optimization",
+                "2": "Implement PCI-DSS-aligned controls",
+                "3": "Adopt Scrum, Kanban and value-stream mapping"
+              }
+            },
+            "2": {
+              "heading": "Transfer | Months 21–24",
+              "items": {
+                "0": "Gradual handover to parent organization",
+                "1": "92% technical team retention; 100% leadership and operations retention",
+                "2": "Scalable cloud architecture, HRMS/CRM and ongoing support"
+              }
+            }
+          }
+        },
+        "mobility-platform": {
+          "category": "PRODUCT",
+          "shortTitle": "Mobility Platform",
+          "title": "Engineering a Mobility & Logistics Platform",
+          "summary": "Ride and logistics platform built from scratch, launched, and handed over with full IP.",
+          "highlightMetric": "Full IP Handover",
+          "challenge": "Build a greenfield ride and logistics platform, establish product and business operations, secure approvals and transfer ownership to the client.",
+          "columns": {
+            "0": {
+              "heading": "Product Engineering",
+              "items": {
+                "0": "End-to-end development through production launch",
+                "1": "Mobile-first, cloud-first microservices",
+                "2": "Native iOS/Android apps and React administration UI",
+                "3": "Java, Python, Spring Boot, Kafka and Redis"
+              }
+            },
+            "1": {
+              "heading": "Business Enablement",
+              "items": {
+                "0": "Set up technology, marketing, partner and customer-success teams",
+                "1": "Support legal entity formation and regulatory approvals",
+                "2": "Establish product KPIs, processes and partner ecosystem"
+              }
+            },
+            "2": {
+              "heading": "Value Delivered",
+              "items": {
+                "0": "Scalable Kubernetes-based deployment and disaster recovery",
+                "1": "Efficient ramp-up and ramp-down during delivery",
+                "2": "Transfer of teams, assets, software and IP",
+                "3": "Continued partnership for city-by-city rollout"
+              }
+            }
+          }
+        },
+        "ai-driver-onboarding": {
+          "category": "AI & AUTOMATION",
+          "shortTitle": "AI Driver Onboarding",
+          "title": "AI Agent for Driver Onboarding",
+          "summary": "Ride-hailing platform. AI agent that handles driver registration and document checks.",
+          "highlightMetric": "Automated Onboarding",
+          "challenge": "A ride-hailing platform needed to onboard drivers faster, with document checks and approvals handled without manual back-and-forth.",
+          "columns": {
+            "0": {
+              "heading": "Solution",
+              "items": {
+                "0": "AI agent that guides drivers through registration",
+                "1": "Document capture, extraction and validation",
+                "2": "Hand-off to background checks and approvals",
+                "3": "Human review for exceptions only"
+              }
+            },
+            "1": {
+              "heading": "Technology",
+              "items": {
+                "0": "Conversational agent built on a large language model",
+                "1": "Document extraction and validation",
+                "2": "Integration with the platform's onboarding back end"
+              }
+            },
+            "2": {
+              "heading": "Results",
+              "items": {
+                "0": "Registration and document checks handled by the agent",
+                "1": "Operations team reviews exceptions only",
+                "2": "Shorter time from sign-up to first ride"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+    "services": {
+    "whatWeDo": {
+      "eyebrow": "What We Do",
+      "heading": "Practice Areas",
+      "einvoiceProcessTitle": "E-Invoicing & Tax Compliance Delivery Process",
+      "einvoiceSteps": [
+        {
+          "title": "Assess",
+          "description": "Applicable mandates, current invoice process, ERP and data gaps"
+        },
+        {
+          "title": "Design & Integrate",
+          "description": "ERP data mapped to e-invoice formats through connectors or APIs"
+        },
+        {
+          "title": "Implement & Test",
+          "description": "Configuration, validation rules and end-to-end testing"
+        },
+        {
+          "title": "Support",
+          "description": "Monitoring, exception handling, reconciliation and mandate updates"
+        }
+      ]
+    },
+    "practiceAreas": [
+      {
+        "title": "Digital, Cloud & AI",
+        "tagline": "End-to-end product engineering, cloud modernization, enterprise data platforms and agentic AI.",
+        "services": [
+          {
+            "name": "Digital Engineering",
+            "summary": "Products, applications, modernization, experience"
+          },
+          {
+            "name": "Cloud Transformation",
+            "summary": "Advisory, migration, cloud-native, FinOps"
+          },
+          {
+            "name": "Data & Analytics",
+            "summary": "Data platforms, BI, advanced analytics, governance"
+          },
+          {
+            "name": "AI & Generative AI",
+            "summary": "Assistants, agentic AI, knowledge intelligence, ML"
+          }
+        ]
+      },
+      {
+        "title": "E-Invoice, Compliance & ERP",
+        "tagline": "E-invoicing and tax compliance integrated directly with your existing ERP and finance workflows.",
+        "services": [
+          {
+            "name": "E-Invoicing",
+            "summary": "Invoice generation, validation and submission"
+          },
+          {
+            "name": "Tax Compliance",
+            "summary": "Reporting, reconciliation, audit trail"
+          },
+          {
+            "name": "ERP Integration",
+            "summary": "Connecting invoicing and tax data to ERP systems"
+          },
+          {
+            "name": "Enterprise Applications",
+            "summary": "ERP, CRM, workflow automation"
+          }
+        ]
+      },
+      {
+        "title": "Consulting, GCC & Offshore",
+        "tagline": "Strategic advisory, Global Capability Centers under BOT, dedicated offshore teams, managed services and cybersecurity.",
+        "services": [
+          {
+            "name": "Professional Consulting",
+            "summary": "Roadmaps, operating models, PMO, governance"
+          },
+          {
+            "name": "GCC & BOT Services",
+            "summary": "Build-Operate-Transfer and managed GCCs"
+          },
+          {
+            "name": "Offshore Teams",
+            "summary": "Dedicated teams and specialist staffing"
+          },
+          {
+            "name": "Managed Services",
+            "summary": "Application, cloud, DevSecOps and SRE support"
+          },
+          {
+            "name": "Cybersecurity",
+            "summary": "Assessment, cloud security, managed security, compliance (Delivered with Endurance Security)"
+          }
+        ]
+      }
+  ],
     "gcc": {
-      "title": "GCC-as-a-Service",
-      "subtitle": "Build-Operate-Transfer from Hyderabad"
+      "eyebrow": "Flagship Offering — GCC Solutions",
+      "heading": "Build Your Global Capability Center in India with Confidence",
+      "subtitle": "GCC-as-a-Service: A structured path from idea to ownership transfer.",
+      "stageLabel": "Stage",
+      "deliverablesTitle": "Key Activities & Deliverables",
+      "engagementModelsTitle": "GCC Engagement Models",
+      "engagementModelsDescription": "Select an engagement model to view how SigmaSoft structures governance, operations and ownership transfer.",
+      "focusAreasTitle": "GCC Focus Areas",
+      "focusAreas": [
+        "Engineering",
+        "AI & Data",
+        "Cloud",
+        "Security",
+        "Shared Services Centers"
+      ],
+      "locationStatement": "Delivered from our Global Development and Capability Center in Madhapur, Hyderabad.",
+      "stages": {
+        "strategy-advisory": {
+          "title": "Strategy & Advisory",
+          "shortDesc": "Feasibility, business case, operating model",
+          "fullTitle": "GCC Strategy & Advisory",
+          "overview": "Establish a clear foundation before committing capital or headcount. We evaluate feasibility, build the business case with costed options, and define the target operating model.",
+          "deliverables": [
+            "Feasibility assessment and GCC location decision support",
+            "Business case modeling and costed engagement options",
+            "Target operating model and governance structure",
+            "Role roadmap across engineering, data, AI and shared services"
+          ]
+        },
+        "setup-infrastructure": {
+          "title": "Build",
+          "shortDesc": "Setup, infrastructure, compliance",
+          "fullTitle": "GCC Setup & Infrastructure",
+          "overview": "Rapidly stand up your India center from our Global Development and Capability Center in Madhapur, Hyderabad, with enterprise-grade IT infrastructure, network security and local compliance.",
+          "deliverables": [
+            "Office workspace setup in Madhapur, Hyderabad",
+            "IT infrastructure, cloud landing zones and network security",
+            "Local regulatory compliance and legal entity formation support",
+            "HRMS, CRM and operational tooling setup"
+          ]
+        },
+        "operations-talent": {
+          "title": "Operate",
+          "shortDesc": "Talent, leadership hiring, governance",
+          "fullTitle": "GCC Operations & Talent",
+          "overview": "Hire, onboard and retain high-performing engineering and leadership teams while running day-to-day operations under client-aligned SLAs, SOPs and agile delivery metrics.",
+          "deliverables": [
+            "Technical and leadership hiring, onboarding and skills development",
+            "Client-aligned governance, SLAs and standard operating procedures (SOPs)",
+            "Scrum, Kanban and value-stream delivery management",
+            "Ongoing HR, retention programs and workplace operations"
+          ]
+        },
+        "scaling-coes": {
+          "title": "Scale",
+          "shortDesc": "Engineering, AI, cloud and analytics CoEs",
+          "fullTitle": "GCC Scaling & Centers of Excellence",
+          "overview": "Expand your capability center beyond initial teams into specialized Centers of Excellence across Engineering, AI & Data, Cloud, Security and Shared Services.",
+          "deliverables": [
+            "Product and platform engineering scale-up (.NET, Java, web, mobile)",
+            "AI & Data Centers of Excellence (LLMs, AI agents, BI, data governance)",
+            "Cloud & DevSecOps Centers of Excellence",
+            "Security and shared services centers"
+          ]
+        },
+        "transition-transfer": {
+          "title": "Transfer",
+          "shortDesc": "Governance, workforce and knowledge handover",
+          "fullTitle": "GCC Transition & Transfer",
+          "overview": "Execute a structured, low-risk handover of teams, assets, governance, software and IP to your parent organization on an agreed timeline.",
+          "deliverables": [
+            "Structured 24-month transition and change-control execution",
+            "Gradual workforce, leadership and operations handover",
+            "Transfer of assets, software, documentation and IP ownership framework",
+            "Post-transfer advisory and ongoing support options"
+          ]
+        }
+      },
+      "models": [
+        {
+          "name": "Build-Operate-Transfer (BOT)",
+          "summary": "For clients who want their own offshore center built, operated and transferred on an agreed timeline.",
+          "details": "SigmaSoft handles setup, infrastructure, compliance, hiring and day-to-day operations during the Build and Operate phases, then executes a structured transition of governance, workforce, assets and IP to your organization."
+        },
+        {
+          "name": "Managed GCC",
+          "summary": "Dedicated capability center operated continuously by SigmaSoft under client-aligned SLAs and governance.",
+          "details": "Ideal for enterprises that want the stability, talent quality and dedicated culture of a Global Capability Center in Hyderabad without assuming local entity administration."
+        },
+        {
+          "name": "Hybrid GCC",
+          "summary": "A blended model combining your core captive team with SigmaSoft-managed engineering and specialist capacity.",
+          "details": "Enables flexible scaling across specialized skills in AI, cloud, .NET, Java and data while maintaining unified governance and delivery standards."
+        },
+        {
+          "name": "Center of Excellence (CoE)",
+          "summary": "Focused capability hubs built around specific technology domains such as Engineering, AI & Data, Cloud or Security.",
+          "details": "Establishes reusable architecture, standards, automation and specialist talent pools across priority enterprise initiatives."
+        }
+      ]
     },
-    "erp": {
-      "title": "E-Invoicing & ERP",
-      "subtitle": "Avalara Certified Implementation Partner"
-    },
-    "security": {
-      "title": "Cybersecurity & Managed Ops",
-      "subtitle": "Delivered with Endurance Security"
+    "capabilities": {
+      "eyebrow": "Our Capabilities",
+      "heading": "Technical & Delivery Capabilities",
+      "description": "Expand each category to inspect detailed skills, compliance frameworks and typical delivery work.",
+      "categoryLabel": "Capability",
+      "skillsLabel": "Skills",
+      "typicalWorkLabel": "Typical Work",
+      "engagementModelsTitle": "Engagement Models",
+      "digital": {
+        "title": "Digital, Cloud & AI"
+      },
+      "digitalEngineering": {
+        "title": "Digital Engineering",
+        "description": "New product builds, application development and modernization of legacy systems.",
+        "skills": ".NET, Java, web and mobile",
+        "work": "Platform rebuilds, API layers, legacy migration"
+      },
+      "cloudTransformation": {
+        "title": "Cloud Transformation",
+        "description": "Cloud assessment, migration and cloud-native development, including FinOps.",
+        "skills": "Cloud architecture, DevOps, FinOps",
+        "work": "Landing zones, workload migration, cost optimization"
+      },
+      "dataAnalytics": {
+        "title": "Data & Analytics",
+        "description": "Data platforms, pipelines, reporting and data governance.",
+        "skills": "Data engineering, BI, data quality",
+        "work": "Data warehouse builds, dashboards, data migration"
+      },
+      "ai": {
+        "title": "AI & Generative AI",
+        "description": "AI assistants, agent-based automation, document processing and ML models.",
+        "skills": "LLM applications, AI agents, ML engineering",
+        "work": "Invoice processing agents, knowledge assistants, process automation"
+      },
+      "einvoice": {
+        "title": "E-Invoice, Compliance & ERP"
+      },
+      "einvoicing": {
+        "title": "E-Invoicing",
+        "items": [
+          "Invoice generation",
+          "Validation",
+          "Submission"
+        ]
+      },
+      "taxCompliance": {
+        "title": "Tax Compliance",
+        "items": [
+          "Reporting",
+          "Reconciliation",
+          "Audit trail"
+        ]
+      },
+      "erpIntegration": {
+        "title": "ERP Integration",
+        "items": [
+          "Connecting invoicing and tax data to ERP systems"
+        ]
+      },
+      "enterpriseApplications": {
+        "title": "Enterprise Applications",
+        "items": [
+          "ERP",
+          "CRM",
+          "Workflow automation"
+        ]
+      },
+      "consulting": {
+        "title": "Consulting, GCC & Offshore"
+      },
+      "professionalConsulting": {
+        "title": "Professional Consulting",
+        "description": "Roadmaps, operating models, PMO and governance."
+      },
+      "gccBot": {
+        "title": "GCC & BOT Services",
+        "description": "Build-Operate-Transfer and Managed GCCs."
+      },
+      "offshoreTeams": {
+        "title": "Offshore Teams",
+        "description": "Dedicated teams and specialist staffing."
+      },
+      "engagementModels": [
+        {
+          "title": "Advisory",
+          "suitedFor": "Roadmaps, business cases and GCC location decisions.",
+          "output": "Recommendations with costed options."
+        },
+        {
+          "title": "Project Delivery",
+          "suitedFor": "Defined scope such as a migration, e-invoicing rollout or AI build.",
+          "output": "Fixed-scope delivery against milestones."
+        },
+        {
+          "title": "Dedicated Team",
+          "suitedFor": "Additional capacity in .NET, Java, Data, Cloud or AI.",
+          "output": "A team working as an extension of yours."
+        },
+        {
+          "title": "GCC & BOT",
+          "suitedFor": "Clients who want their own offshore center.",
+          "output": "An operating center, transferred on an agreed timeline."
+        }
+      ],
+      "testing": {
+        "title": "Testing & Quality Assurance",
+        "manual": {
+          "title": "Manual Testing",
+          "items": [
+            "Functional Testing",
+            "Regression Testing",
+            "Smoke and Sanity Testing",
+            "Integration Testing",
+            "System Testing",
+            "User Acceptance Testing (UAT)",
+            "Exploratory Testing",
+            "Compatibility Testing"
+          ]
+        },
+        "automated": {
+          "title": "Automated Testing",
+          "items": [
+            "UI Automation Testing",
+            "API Automation Testing",
+            "Regression Automation",
+            "End-to-End Testing",
+            "Cross-Browser Automation",
+            "Test Script Development and Maintenance",
+            "Automated Test Execution and Reporting"
+          ]
+        },
+        "practices": {
+          "title": "Testing Practices",
+          "items": [
+            "Test Planning and Strategy",
+            "Test Case Design and Execution",
+            "Defect Identification and Tracking",
+            "Test Coverage and Quality Assessment",
+            "Continuous Testing",
+            "Quality Assurance and Release Validation"
+          ]
+        }
+      },
+      "security": {
+        "title": "Cybersecurity & Operations",
+        "cybersecurityTitle": "Cybersecurity",
+        "partner": "With Endurance Security",
+        "cybersecurityItems": [
+          "Security, risk and vulnerability assessments",
+          "Penetration testing",
+          "Zero Trust, identity and access management, data protection",
+          "Threat monitoring, incident response and security operations"
+        ],
+        "managedServicesTitle": "Managed Services",
+        "managedServicesItems": [
+          "Application managed services: L1, L2, L3 support",
+          "Cloud managed services: infrastructure, backup and recovery",
+          "DevSecOps: CI/CD, infrastructure as code, secure releases",
+          "Site reliability engineering and capacity planning"
+        ]
+      }
     }
   }
-}
 }

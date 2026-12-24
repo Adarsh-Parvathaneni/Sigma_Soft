@@ -22,38 +22,360 @@
     "careersDescription": "Explora oportunidades y únete a nuestro equipo",
     "whatWeDoDescription": "Tres áreas principales de práctica",
     "capabilitiesDescription": "Ingeniería, nube, IA, ERP y seguridad",
-    "partnersDescription": "Alianzas estratégicas y tecnológicas"
+    "partnersDescription": "Alianzas estratégicas y tecnológicas",
+    "industriesDescription": "Industrias y sectores a los que prestamos servicio"
   },
   "language": {
     "select": "Seleccionar idioma"
   },
   "hero": {
-  "eyebrow": "Consultoría y desarrollo de tecnología empresarial",
-  "headingFirst": "Tecnología",
-  "headingMiddle": ", Ingeniería y ",
-  "headingLast": "Entrega Offshore",
-  "subtitle": "Su socio ágil y de confianza en tecnología digital, datos, IA y transformación global",
-  "contactButton": "Contáctenos",
-  "exploreButton": "Explore nuestras capacidades",
-  "pillarsTitle": "Áreas principales de especialización y entrega",
-  "location": "EE. UU. e Hyderabad",
-  "offerings": {
-    "digital": {
-      "title": "Digital, Nube e IA",
-      "subtitle": "Ingeniería de productos, nube, datos e IA generativa"
+    "eyebrow": "Consultoría y desarrollo de tecnología empresarial",
+    "headingFirst": "Tecnología",
+    "headingMiddle": ", Ingeniería y ",
+    "headingLast": "Entrega Offshore",
+    "subtitle": "Su socio ágil y de confianza en tecnología digital, datos, IA y transformación global",
+    "contactButton": "Contáctenos",
+    "exploreButton": "Explore nuestras capacidades",
+    "pillarsTitle": "Áreas principales de especialización y entrega",
+    "location": "EE. UU. e Hyderabad",
+    "offerings": {
+      "digital": {
+        "title": "Digital, Nube e IA",
+        "subtitle": "Ingeniería de productos, nube, datos e IA generativa"
+      },
+      "gcc": {
+        "title": "GCC como servicio",
+        "subtitle": "Construir, operar y transferir desde Hyderabad"
+      },
+      "erp": {
+        "title": "Facturación electrónica y ERP",
+        "subtitle": "Socio certificado de implementación de Avalara"
+      },
+      "security": {
+        "title": "Ciberseguridad y operaciones gestionadas",
+        "subtitle": "Servicios prestados con Endurance Security"
+      }
+    }
+  },
+  "footer": {
+    "description": "Empresa de consultoría e ingeniería tecnológica especializada en ingeniería digital, transformación en la nube, datos, IA, facturación electrónica, cumplimiento normativo, GCC y servicios offshore.",
+    "company": "Empresa",
+    "services": "Servicios y soluciones",
+    "contact": "Contacto",
+    "rights": "Todos los derechos reservados.",
+    "tagline": "SigmaSoft | Digital, Datos, IA y Transformación Global",
+    "links": {
+      "about": "Sobre Nosotros",
+      "journey": "Nuestra Trayectoria",
+      "trackRecord": "Experiencia",
+      "leadership": "Liderazgo",
+      "partners": "Nuestros Socios",
+      "whySigmaSoft": "Por qué SigmaSoft",
+      "whatWeDo": "Qué Hacemos",
+      "gcc": "Soluciones GCC",
+      "capabilities": "Nuestras Capacidades",
+      "industries": "Sectores",
+      "contact": "Contáctenos"
+    }
+  },
+  "company": {
+    "about": {
+      "eyebrow": "Quiénes Somos",
+      "heading": "Un socio tecnológico centrado en las necesidades empresariales",
+      "paragraph1": "SigmaSoft es una empresa de consultoría e ingeniería tecnológica fundada en Estados Unidos en 2015. Trabajamos con organizaciones empresariales para ofrecer soluciones tecnológicas, desarrollar capacidades de ingeniería y apoyar iniciativas de transformación.",
+      "paragraph2": "Nuestra experiencia abarca plataformas empresariales, ingeniería digital, nube, datos, IA, ciberseguridad y desarrollo de Centros de Capacidades Globales. Combinamos experiencia en consultoría con ejecución práctica para apoyar a las organizaciones a lo largo de su evolución tecnológica.",
+      "certification": "Socio certificado de implementación de Avalara, que presta apoyo a iniciativas empresariales de facturación electrónica y ERP.",
+      "visionTitle": "Nuestra Visión",
+      "vision": "Ser un socio tecnológico global de confianza que permita a las organizaciones alcanzar resultados empresariales significativos mediante la tecnología y la ingeniería.",
+      "missionTitle": "Nuestra Misión",
+      "mission": "Ofrecer soluciones tecnológicas fiables, escalables y prácticas mediante la excelencia en ingeniería, la colaboración y las alianzas a largo plazo.",
+      "valuesTitle": "Nuestros Valores Fundamentales",
+      "values": {
+        "0": {
+          "name": "Éxito del Cliente",
+          "description": "Nos centramos en comprender las necesidades de nuestros clientes y ofrecer resultados que generen valor duradero."
+        },
+        "1": {
+          "name": "Innovación",
+          "description": "Exploramos continuamente nuevas tecnologías y enfoques para resolver los desafíos empresariales en evolución."
+        },
+        "2": {
+          "name": "Excelencia",
+          "description": "Mantenemos altos estándares en ingeniería, entrega, calidad y relaciones con los clientes."
+        },
+        "3": {
+          "name": "Integridad",
+          "description": "Construimos relaciones basadas en la transparencia, la responsabilidad y las prácticas éticas."
+        },
+        "4": {
+          "name": "Colaboración",
+          "description": "Trabajamos estrechamente con clientes y equipos, compartiendo conocimientos y responsabilidades para alcanzar objetivos comunes."
+        }
+      }
     },
-    "gcc": {
-      "title": "GCC como servicio",
-      "subtitle": "Construir, operar y transferir desde Hyderabad"
+    "journey": {
+      "eyebrow": "Nuestra Historia",
+      "heading": "Nuestra Trayectoria Desde 2015",
+      "keyHighlights": "Aspectos Destacados",
+      "closingStatement": "Once años de consultoría y prestación de servicios para clientes empresariales en EE. UU., y ahora contamos con nuestro propio centro de entrega en Hyderabad.",
+      "milestones": {
+        "2015": {
+          "title": "Fundación",
+          "summary": "Empresa de consultoría tecnológica fundada en EE. UU. para prestar servicios a equipos de TI empresariales.",
+          "tags": {
+            "0": "Fundación en EE. UU.",
+            "1": "TI Empresarial"
+          },
+          "details": {
+            "0": "Fundada en 2015 en Estados Unidos como empresa de consultoría e ingeniería tecnológica.",
+            "1": "Enfocada en prestar servicios a equipos de TI empresariales en sistemas centrales de negocio e iniciativas de datos."
+          }
+        },
+        "enterprise-programs": {
+          "title": "Programas Empresariales",
+          "summary": "Proyectos de Oracle, Microsoft, Salesforce e inteligencia empresarial para clientes de salud, finanzas y telecomunicaciones.",
+          "tags": {
+            "0": "Oracle",
+            "1": "Microsoft",
+            "2": "Salesforce",
+            "3": "BI"
+          },
+          "details": {
+            "0": "Ejecución de programas de Oracle, Microsoft, Salesforce e inteligencia empresarial.",
+            "1": "Apoyo a clientes empresariales de los sectores de salud, servicios financieros, comercio minorista, telecomunicaciones y sector público."
+          }
+        },
+        "first-gcc": {
+          "title": "Primer Centro GCC",
+          "summary": "Centro de I+D en India para una empresa global de dispositivos wearables de salud, bajo un modelo BOT.",
+          "tags": {
+            "0": "Salud",
+            "1": "Modelo BOT",
+            "2": "96% de Retención"
+          },
+          "details": {
+            "0": "Creación de un centro de I+D en India para una empresa global de dispositivos wearables de salud bajo un modelo Build-Operate-Transfer (BOT).",
+            "1": "Logro de una retención superior al 96% en equipos multidisciplinares de arquitectos, desarrolladores, especialistas en DevOps y líderes ágiles."
+          }
+        },
+        "fintech-bot": {
+          "title": "BOT Fintech",
+          "summary": "Equipo de plataforma de pagos creado, gestionado y transferido al cliente durante 24 meses.",
+          "tags": {
+            "0": "Fintech",
+            "1": "BOT de 24 Meses",
+            "2": "92% de Retención"
+          },
+          "details": {
+            "0": "Creación, operación y transferencia de una organización de ingeniería de pasarelas de pago seguras en India durante 24 meses.",
+            "1": "Logro de una retención del 92% del equipo técnico y del 100% de los equipos de liderazgo y operaciones en el momento de la transferencia."
+          }
+        },
+        "mobility-platform": {
+          "title": "Plataforma de Movilidad",
+          "summary": "Plataforma de transporte y logística desarrollada desde cero, lanzada y transferida al cliente.",
+          "tags": {
+            "0": "Ingeniería de Producto",
+            "1": "Transferencia Total de PI"
+          },
+          "details": {
+            "0": "Desarrollo de una nueva plataforma de transporte y logística desde cero hasta su lanzamiento en producción.",
+            "1": "Transferencia de equipos, activos, software y toda la propiedad intelectual al cliente, con una colaboración continua para su expansión."
+          }
+        },
+        "2026": {
+          "title": "Centro de Entrega y Alianzas en India",
+          "summary": "Apertura de un Centro Global de Desarrollo y Capacidades en Madhapur, Hyderabad.",
+          "tags": {
+            "0": "GCC Hyderabad",
+            "1": "Avalara",
+            "2": "Zenious",
+            "3": "Endurance Security"
+          },
+          "details": {
+            "0": "Apertura del Centro Global de Desarrollo y Capacidades de SigmaSoft en Madhapur, Hyderabad.",
+            "1": "Establecimiento de alianzas estratégicas con Avalara, Zenious y Endurance Security."
+          }
+        }
+      }
     },
-    "erp": {
-      "title": "Facturación electrónica y ERP",
-      "subtitle": "Socio certificado de implementación de Avalara"
-    },
-    "security": {
-      "title": "Ciberseguridad y operaciones gestionadas",
-      "subtitle": "Servicios prestados con Endurance Security"
+    "trackRecord": {
+      "eyebrow": "Experiencia",
+      "heading": "SigmaSoft en Cifras",
+      "metrics": {
+        "0": {
+          "description": "En consultoría de tecnología empresarial, desde 2015."
+        },
+        "1": {
+          "description": "Clientes empresariales, incluidas compañías de Fortune 500."
+        },
+        "2": {
+          "description": "Sectores atendidos, desde la salud hasta el sector público."
+        },
+        "3": {
+          "description": "Retención del equipo en un centro de I+D de salud creado bajo un modelo BOT."
+        },
+        "4": {
+          "description": "Retención del equipo técnico en un programa BOT de fintech."
+        },
+        "5": {
+          "description": "Desde la creación hasta la transferencia en dos programas BOT."
+        }
+      },
+      "caseStudiesTitle": "Proyectos Seleccionados de Clientes",
+      "caseStudiesDescription": "Seleccione cualquier caso de estudio para consultar el desafío, la ejecución y el valor aportado.",
+      "viewCaseStudy": "Ver Caso de Estudio Completo",
+      "ctaTitle": "¿Está trabajando en algo similar?",
+      "ctaDescription": "Escriba a {{email}} para obtener el caso de estudio completo o concertar una llamada de referencia.",
+      "contactButton": "Contáctenos",
+      "modal": {
+        "eyebrow": "Caso de Estudio",
+        "close": "Cerrar caso de estudio",
+        "challenge": "Desafío Empresarial"
+      },
+      "cases": {
+        "healthcare-rnd": {
+          "category": "SALUD",
+          "shortTitle": "Centro de I+D de Salud",
+          "title": "Creación de un Centro Global de I+D de Salud",
+          "summary": "Empresa global de wearables. Centro de I+D en India creado bajo un modelo BOT, con un 96% de retención del equipo.",
+          "highlightMetric": "96% de Retención del Equipo",
+          "challenge": "Una empresa global de dispositivos wearables de salud necesitaba un centro de I+D en India con un nivel de autonomía similar al de un centro propio, control operativo y un proceso de transición estructurado.",
+          "columns": {
+            "0": {
+              "heading": "Modelo de Colaboración",
+              "items": {
+                "0": "Modelo Build-Operate-Transfer (BOT) para equipos e infraestructura a largo plazo",
+                "1": "Entrega gestionada mediante precio fijo o tiempo y materiales para proyectos a corto plazo",
+                "2": "Plan de transición y gestión del cambio de 24 meses"
+              }
+            },
+            "1": {
+              "heading": "Ejecución",
+              "items": {
+                "0": "Gobernanza, SLA y procedimientos operativos alineados con el cliente",
+                "1": "Entorno de trabajo y operaciones tecnológicas seguros y escalables",
+                "2": "Contratación, incorporación y desarrollo de habilidades",
+                "3": "Ingeniería empresarial, móvil, nube, DevOps y datos"
+              }
+            },
+            "2": {
+              "heading": "Valor Aportado",
+              "items": {
+                "0": "Equipo de I+D formado con una retención superior al 96%",
+                "1": "Arquitectos, desarrolladores, especialistas en DevOps y líderes ágiles multidisciplinares",
+                "2": "Cultura operativa autónoma y marco claro de propiedad intelectual"
+              }
+            }
+          }
+        },
+        "fintech": {
+          "category": "FINTECH",
+          "shortTitle": "Plataforma de Pagos Fintech",
+          "title": "Lanzamiento de una Plataforma de Pagos Escalable",
+          "summary": "Pasarela de pagos en India, creada, gestionada y transferida en 24 meses. Retención técnica del 92%.",
+          "highlightMetric": "92% de Retención Técnica",
+          "challenge": "Una empresa de servicios financieros necesitaba una pasarela de pagos segura en India, con cumplimiento normativo local, infraestructura y equipos de ingeniería.",
+          "columns": {
+            "0": {
+              "heading": "Construcción | Meses 1–6",
+              "items": {
+                "0": "Configuración de oficinas, infraestructura de TI y seguridad de red",
+                "1": "Contratación de equipos de Java, Spring Boot, React, nube y DevSecOps",
+                "2": "Establecimiento de métricas de entrega ágil y transferencia de conocimientos"
+              }
+            },
+            "1": {
+              "heading": "Operación | Meses 7–21",
+              "items": {
+                "0": "Ampliación de los equipos de ingeniería, producto y soporte",
+                "1": "Gestión de operaciones, formación y optimización",
+                "2": "Implementación de controles alineados con PCI-DSS",
+                "3": "Adopción de Scrum, Kanban y mapeo del flujo de valor"
+              }
+            },
+            "2": {
+              "heading": "Transferencia | Meses 21–24",
+              "items": {
+                "0": "Transferencia gradual a la organización matriz",
+                "1": "92% de retención del equipo técnico y 100% de retención de liderazgo y operaciones",
+                "2": "Arquitectura de nube escalable, HRMS/CRM y soporte continuo"
+              }
+            }
+          }
+        },
+        "mobility-platform": {
+          "category": "PRODUCTO",
+          "shortTitle": "Plataforma de Movilidad",
+          "title": "Ingeniería de una Plataforma de Movilidad y Logística",
+          "summary": "Plataforma de transporte y logística desarrollada desde cero, lanzada y transferida con toda la propiedad intelectual.",
+          "highlightMetric": "Transferencia Total de PI",
+          "challenge": "Desarrollar una nueva plataforma de transporte y logística, establecer las operaciones de producto y negocio, obtener las aprobaciones y transferir la propiedad al cliente.",
+          "columns": {
+            "0": {
+              "heading": "Ingeniería de Producto",
+              "items": {
+                "0": "Desarrollo integral hasta el lanzamiento en producción",
+                "1": "Microservicios con enfoque móvil y cloud-first",
+                "2": "Aplicaciones nativas para iOS/Android e interfaz de administración React",
+                "3": "Java, Python, Spring Boot, Kafka y Redis"
+              }
+            },
+            "1": {
+              "heading": "Habilitación Empresarial",
+              "items": {
+                "0": "Creación de equipos de tecnología, marketing, alianzas y éxito del cliente",
+                "1": "Apoyo en la constitución de la entidad legal y las aprobaciones normativas",
+                "2": "Establecimiento de KPI de producto, procesos y ecosistema de socios"
+              }
+            },
+            "2": {
+              "heading": "Valor Aportado",
+              "items": {
+                "0": "Implementación escalable basada en Kubernetes y recuperación ante desastres",
+                "1": "Ampliación y reducción eficiente de equipos durante la entrega",
+                "2": "Transferencia de equipos, activos, software y propiedad intelectual",
+                "3": "Colaboración continua para la expansión ciudad por ciudad"
+              }
+            }
+          }
+        },
+        "ai-driver-onboarding": {
+          "category": "IA Y AUTOMATIZACIÓN",
+          "shortTitle": "Incorporación de Conductores con IA",
+          "title": "Agente de IA para la Incorporación de Conductores",
+          "summary": "Plataforma de transporte. Agente de IA que gestiona el registro de conductores y la verificación de documentos.",
+          "highlightMetric": "Incorporación Automatizada",
+          "challenge": "Una plataforma de transporte necesitaba acelerar la incorporación de conductores, gestionando la verificación de documentos y las aprobaciones sin intercambios manuales repetitivos.",
+          "columns": {
+            "0": {
+              "heading": "Solución",
+              "items": {
+                "0": "Agente de IA que guía a los conductores durante el registro",
+                "1": "Captura, extracción y validación de documentos",
+                "2": "Transferencia a los procesos de verificación de antecedentes y aprobación",
+                "3": "Revisión humana únicamente para excepciones"
+              }
+            },
+            "1": {
+              "heading": "Tecnología",
+              "items": {
+                "0": "Agente conversacional basado en un modelo de lenguaje grande",
+                "1": "Extracción y validación de documentos",
+                "2": "Integración con el sistema de backend de incorporación de la plataforma"
+              }
+            },
+            "2": {
+              "heading": "Resultados",
+              "items": {
+                "0": "Registro y verificación de documentos gestionados por el agente",
+                "1": "El equipo de operaciones revisa únicamente las excepciones",
+                "2": "Menor tiempo desde el registro hasta el primer viaje"
+              }
+            }
+          }
+        }
+      }
     }
   }
-}
 }
